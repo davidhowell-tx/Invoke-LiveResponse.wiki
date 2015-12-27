@@ -9,22 +9,6 @@ Invoke-LiveResponse is a modular live incident response tool written in PowerShe
 * Ability to create logical groups of modules for common tasks
 * Ability to perform triage against a remote Windows host without exposing credentials
 
-
-
-
-# Usage
-Set a persistent Save Path:
-> Invoke-LiveResponse.ps1 -Config -SavePath C:\LR_Results
-
-Show a list of available modules:
-> Invoke-LiveResponse.ps1 -ShowModules
-
-Show a list of available module sets:
-> Invoke-LiveResponse.ps1 -ShowModuleSets
-
-Execute the "MalwareTriage" Module Set against the local computer
-> Invoke-LiveResponse.ps1 -ComputerName localhost -ModuleSet MalwareTriage
-
 # Releases
 ## Version 1.0
 Initial framework written with GUI plugin.
