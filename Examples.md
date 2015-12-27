@@ -1,5 +1,5 @@
-### Configure the default save path
-> Invoke-LiveResponse -Config -SavePath \\servername\smbshare\LRResults
+### Set a persistent Save Path
+> Invoke-LiveResponse -Config -SavePath \\\\servername\smbshare\LRResults
 
 ### Configure the number of concurrent jobs
 > Invoke-LiveResponse -Config -ConcurrentJos 5
