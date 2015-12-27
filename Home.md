@@ -15,7 +15,7 @@ Show a list of available module sets:
 Execute the "MalwareTriage" Module Set against the local computer
 > Invoke-LiveResponse.ps1 -ComputerName localhost -ModuleSet MalwareTriage
 
-# Roadmap
+# Releases
 ## Version 1.0
 Initial framework written with GUI plugin.
 
@@ -25,6 +25,11 @@ A new configuration option was added to allow the user to specify the number of 
 > Invoke-LiveResponse.ps1 -Config -ConcurrentJobs <integer>
 
 So far the tool hasn't been tested with a large number of jobs, and may not be well tuned for it.
+
+# Roadmap
+Currently in progress:
+Analysis module capability in main framework
+Passing arguments to modules
 
 ## TO DO LIST
 * Add the capability to pass arguments to modules that may require it.
