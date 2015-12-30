@@ -4,10 +4,10 @@ Collection groups are configured through the CollectionGroups.conf file in the .
 
 Here is a quick look at how to define a Collection Group:
 
-><ExampleCollectionGroup Description="This is an example">
->    <CollectionModule Name="Get-ArpCache.ps1" InputValues="" /> 
->    <CollectionModule Name="Get-DNSCache.ps1" InputValues="" />
->    <CollectionModule Name="Get-ProcessMemory.ps1" InputValues="conhost.exe null" />
-></ExampleCollectionGroup>
+    <ExampleCollectionGroup Description="This is an example">
+        <CollectionModule Name="Get-ArpCache.ps1" InputValues="" /> 
+        <CollectionModule Name="Get-DNSCache.ps1" InputValues="" />
+        <CollectionModule Name="Get-ProcessMemory.ps1" InputValues="conhost.exe null" />
+    </ExampleCollectionGroup>
 
 The 3rd collection module entry is to show how to pass variables to modules that require a variable.  Currently the Get-ProcessMemory module isn't released as I'm still testing the impact to target systems when it is run.
