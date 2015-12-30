@@ -22,8 +22,8 @@ So far the tool hasn't been tested with a large number of jobs, and may not be w
 
 # Roadmap
 Currently in progress:
-Analysis module capability in main framework
-Passing arguments to modules
+* Analysis module capability in main framework
+* Passing arguments to modules
 
 ## TO DO LIST
 * Add the capability to pass arguments to modules that may require it.
