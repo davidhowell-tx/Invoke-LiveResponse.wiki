@@ -1,0 +1,5 @@
+Analysis modules (not available in version 1.1) are PowerShell scripts that are run against the results of collection modules. The idea is to automate as much analysis as possible, and we can do this through the analysis modules.
+
+My initial idea for an analysis module was to create a timeline of all events collected.  This has proven to be a little more difficult than I anticipated, so this particular script will be a while in the making.
+
+Some of my additional ideas that are in the works are a Virus Total checker that takes hashes of processes or files and returns the score on Virus Total and the date of the VT report, or flags it as "unseen".  Another is to create a "rootkit revealer" which requires the normal Get-Processes API query, and the Rekall pslist or psscan, and compares the results of the two to find any hiding processes.
