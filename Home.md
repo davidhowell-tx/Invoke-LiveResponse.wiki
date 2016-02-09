@@ -21,7 +21,14 @@ A new configuration option was added to allow the user to specify the number of 
 So far the tool hasn't been tested with a large number of jobs, and may not be well tuned for it.
 
 ## Version 1.2 - Released December 31, 2015
-
+Added Analysis module functionality to framework, which executes analysis scripts after collection is completed.
+Added capability to pass parameters to modules for collection.
+Added modules to execute Rekall plugins to parse memory artifacts
+* connections - list network connections from memory
+  * connscan - list network connections from memory, including closed connections still resident in memory and anything trying to hide
+  * pslist - list processes contained in the double-linked list of process
+  * psscan - list processes revealed by scanning memory for EProcess structures. can include closed processed still resident in memory, or processes that are hiding by removing their links from the double-linked list
+  * dlllist - list dll modules loaded by each process
 ## Version 1.3 - Released February 1, 2016
 
 # Roadmap
@@ -30,16 +37,6 @@ Currently in progress:
 * Passing arguments to modules
 
 ## TO DO LIST
-* Add the capability to pass arguments to modules that may require it.
-    For example, I'd like to add a module to perform a process memory dump, so I need to be able to pass a process name or process ID to the module.
-* Add the ability to execute Analysis modules.
-    Analysis modules run after the collection modules have completed and can be used to perform assorted tasks against the results.
-* Add a Collection module that runs Rekall to parse memory artifacts
-  * connections - list network connections from memory
-  * connscan - list network connections from memory, including closed connections still resident in memory and anything trying to hide
-  * pslist - list processes contained in the double-linked list of process
-  * psscan - list processes revealed by scanning memory for EProcess structures. can include closed processed still resident in memory, or processes that are hiding by removing their links from the double-linked list
-  * dlllist - list dll modules loaded by each process
 * Add a Collection module that parses the RecentFileCache
 * Add a Collection module that parses users' Recent items
 * Add a Collection module that parses the MFT
